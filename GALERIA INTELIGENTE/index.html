@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="app">
+      <video id="webcam" autoplay playinline></video>
+      <canvas id="canvas" style="display: none;"></canvas>
+
+      <div class="controles">
+        <input type="text" id="legenda" placeholder="Digite uma legenda...">
+        <button id="btn-capturar">📸 Tirar foto e localizar</button>
+      </div>
+      <div id="galeria-container"></div>
+    </div>
+
+    <script src="script/script.js"></script>
+  </body>
+</html>
